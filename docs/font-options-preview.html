@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DA Tuition Font Options</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=DM+Sans:wght@500;700;900&family=Inter:wght@500;700;900&family=Lexend:wght@500;700;900&family=Manrope:wght@500;700;900&family=Nunito+Sans:wght@600;800;900&family=Outfit:wght@500;700;900&family=Plus+Jakarta+Sans:wght@500;700;900&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --ink: #26324a;
+        --muted: #526176;
+        --line: #d7e5f1;
+        --blue: #dcecfb;
+        --pink: #f7e1f1;
+        --lavender: #d8d2f6;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background:
+          radial-gradient(circle at 15% 10%, var(--pink), transparent 28%),
+          radial-gradient(circle at 90% 18%, var(--lavender), transparent 28%),
+          linear-gradient(135deg, #fff, #f8fcff 56%, #fbf8ff);
+        color: var(--ink);
+        font-family: Inter, system-ui, sans-serif;
+        padding: 48px;
+      }
+
+      .wrap {
+        max-width: 1080px;
+        margin: 0 auto;
+      }
+
+      h1 {
+        font-family: Cinzel, Georgia, serif;
+        font-size: 44px;
+        line-height: 1;
+        margin: 0 0 8px;
+        letter-spacing: 0;
+      }
+
+      .note {
+        margin: 0 0 28px;
+        color: var(--muted);
+        font-size: 16px;
+        font-weight: 700;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 16px;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.92);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 22px;
+        box-shadow: 0 14px 34px rgba(92, 111, 131, 0.12);
+      }
+
+      .name {
+        color: #3a356d;
+        font-size: 13px;
+        font-weight: 900;
+        text-transform: uppercase;
+        margin-bottom: 16px;
+      }
+
+      .date {
+        font-size: 19px;
+        font-weight: 700;
+        color: #526176;
+        margin: 0 0 18px;
+      }
+
+      .label {
+        display: inline-flex;
+        background: var(--lavender);
+        color: #3a356d;
+        border-radius: 999px;
+        padding: 7px 12px;
+        font-size: 14px;
+        font-weight: 900;
+      }
+
+      .sample {
+        margin-top: 14px;
+        color: var(--ink);
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 1.45;
+      }
+
+      .inter { font-family: Inter, system-ui, sans-serif; }
+      .manrope { font-family: Manrope, system-ui, sans-serif; }
+      .jakarta { font-family: "Plus Jakarta Sans", system-ui, sans-serif; }
+      .dm { font-family: "DM Sans", system-ui, sans-serif; }
+      .nunito { font-family: "Nunito Sans", system-ui, sans-serif; }
+      .outfit { font-family: Outfit, system-ui, sans-serif; }
+      .lexend { font-family: Lexend, system-ui, sans-serif; }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>OVERVIEW</h1>
+      <p class="note">Header font stays Cinzel. Compare replacement options for dates, labels, buttons, and body UI text below.</p>
+
+      <section class="grid">
+        <article class="card inter">
+          <div class="name">Inter</div>
+          <p class="date">Tuesday 26 May 2026</p>
+          <span class="label">4 Active Sessions</span>
+          <p class="sample">Clean, familiar, and very readable. The safest modern dashboard choice.</p>
+        </article>
+
+        <article class="card manrope">
+          <div class="name">Manrope</div>
+          <p class="date">Tuesday 26 May 2026</p>
+          <span class="label">4 Active Sessions</span>
+          <p class="sample">Polished and slightly softer. Good balance between mature and friendly.</p>
+        </article>
+
+        <article class="card jakarta">
+          <div class="name">Plus Jakarta Sans</div>
+          <p class="date">Tuesday 26 May 2026</p>
+          <span class="label">4 Active Sessions</span>
+          <p class="sample">Rounded, bright, and structured. My pick if you want the portal to feel fresher.</p>
+        </article>
+
+        <article class="card dm">
+          <div class="name">DM Sans</div>
+          <p class="date">Tuesday 26 May 2026</p>
+          <span class="label">4 Active Sessions</span>
+          <p class="sample">Compact and calm. Nice for dense tutor/admin screens with lots of data.</p>
+        </article>
+
+        <article class="card nunito">
+          <div class="name">Nunito Sans</div>
+          <p class="date">Tuesday 26 May 2026</p>
+          <span class="label">4 Active Sessions</span>
+          <p class="sample">More playful and rounded. Good for a student-facing learning feel.</p>
+        </article>
+
+        <article class="card outfit">
+          <div class="name">Outfit</div>
+          <p class="date">Tuesday 26 May 2026</p>
+          <span class="label">4 Active Sessions</span>
+          <p class="sample">Crisp with a little personality. Works well with pastel UI and strong labels.</p>
+        </article>
+
+        <article class="card lexend">
+          <div class="name">Lexend</div>
+          <p class="date">Tuesday 26 May 2026</p>
+          <span class="label">4 Active Sessions</span>
+          <p class="sample">Very readable and education-oriented, but more distinctive than the others.</p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

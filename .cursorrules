@@ -1,0 +1,17 @@
+We are building a modern, high-end Tuition Center Management System.
+
+TECH STACK: 
+React (Vite), Tailwind CSS, lucide-react, Supabase (@supabase/supabase-js), react-katex.
+
+UI & DESIGN RULES (CRITICAL): 
+- Strict Light Mode only. Never use dark mode classes.
+- Main app backgrounds must be `bg-slate-50`.
+- Cards and main containers must use `bg-white rounded-[32px] border border-slate-200 shadow-sm p-10`.
+- Primary accents and main buttons must use `blue-600`.
+- Typography: Headings are `text-slate-900 font-black tracking-tight`. Subtitles are `text-slate-500 font-medium`.
+- Responsive Design: Always code mobile-first. Use `md:` and `lg:` prefixes for wider layouts.
+
+DATABASE ARCHITECTURE:
+1. `profiles`: student_id, full_name, year_group, school, session_time.
+2. `topic_mastery`: student_id, topic, subtopic, points, mastery_level.
+3. `live_exams`: session_time, is_active.

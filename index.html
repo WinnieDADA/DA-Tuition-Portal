@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- DA Tuition brand font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { darkMode: 'class' };
+    </script>
+
+    <!-- ── DA Tuition brand CSS ──────────────────────────────────────────
+         Tailwind Play CDN uses JIT against the rendered DOM, but it won't
+         always catch custom colour names inside React JSX. We define every
+         brand utility class here as real CSS so they always apply.
+    ─────────────────────────────────────────────────────────────────── -->
+    <style>
+      /* ── Backgrounds ─────────────────────────────────── */
+      .bg-da-navy        { background-color: #DCECFB; }
+      .bg-da-navy-800    { background-color: #C8E4F6; }
+      .bg-da-navy-700    { background-color: #B7D9F0; }
+      .bg-da-gold        { background-color: #D8D2F6; }
+      .bg-da-gold-light  { background-color: #F7E1F1; }
+      .bg-da-ivory       { background-color: #FBFAFF; }
+      /* opacity variants */
+      .bg-da-gold\/10    { background-color: rgba(216,210,246,0.38); }
+      .bg-da-gold\/20    { background-color: rgba(216,210,246,0.58); }
+
+      /* ── Text ────────────────────────────────────────── */
+      .text-da-navy      { color: #26324A; }
+      .text-da-navy-700  { color: #35556F; }
+      .text-da-gold      { color: #3A356D; }
+      .text-da-gold-light{ color: #3A356D; }
+      /* opacity variants */
+      .text-da-gold\/70  { color: #3A356D; }
+      .text-da-gold\/80  { color: #3A356D; }
+
+      /* ── Borders ─────────────────────────────────────── */
+      .border-da-gold        { border-color: #B9B5F6; }
+      /* opacity variants */
+      .border-da-gold\/20    { border-color: rgba(185,181,246,0.40); }
+      .border-da-gold\/30    { border-color: rgba(185,181,246,0.52); }
+      .border-da-gold\/40    { border-color: rgba(185,181,246,0.64); }
+      .border-da-gold\/50    { border-color: rgba(185,181,246,0.76); }
+
+      /* ── Gradient stops ──────────────────────────────── */
+      .from-da-navy {
+        --tw-gradient-from: #F7E1F1;
+        --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to, rgba(247,225,241,0));
+      }
+      .to-da-navy-800    { --tw-gradient-to: #DCECFB; }
+
+      /* ── Shadows ─────────────────────────────────────── */
+      .shadow-da-gold\/20 {
+        --tw-shadow-color: rgba(89,84,154,0.18);
+        --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+        box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000),
+                    var(--tw-ring-shadow, 0 0 #0000),
+                    var(--tw-shadow);
+      }
+
+      /* ── Hover variants ──────────────────────────────── */
+      .hover\:bg-da-navy-800:hover    { background-color: #C8E4F6; }
+      .hover\:bg-da-navy-700:hover    { background-color: #B7D9F0; }
+      .hover\:bg-da-gold\/10:hover    { background-color: rgba(216,210,246,0.46); }
+      .hover\:text-da-navy-700:hover  { color: #35556F; }
+      .hover\:text-da-gold-light:hover{ color: #3A356D; }
+      .hover\:border-da-gold\/50:hover{ border-color: rgba(185,181,246,0.76); }
+
+      /* ── Focus ring ──────────────────────────────────── */
+      .focus\:ring-da-gold\/30:focus {
+        --tw-ring-color: rgba(85,150,190,0.32);
+        box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000),
+                    0 0 0 calc(2px + var(--tw-ring-offset-width, 0px)) rgba(85,150,190,0.32),
+                    var(--tw-shadow, 0 0 #0000);
+      }
+
+      /* ── Typography ──────────────────────────────────── */
+      .font-cinzel {
+        font-family: 'Cinzel', Georgia, 'Times New Roman', serif;
+      }
+    </style>
+
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/da-monogram.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#3A356D" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="DA Tuition" />
+    <link rel="apple-touch-icon" href="/pwa-192.png" />
+    <title>DA Tuition Portal</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
